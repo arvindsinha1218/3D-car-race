@@ -58,3 +58,7 @@ Then go to http://localhost:5240. Three.js r128 loads from cdnjs, so the first l
 - `js/game.js`: cars, driving physics, rivals, effects, sound, menus and the main loop
 
 To add a track, add an entry to `LEVELS` in `js/tracks.js`. Keep separate stretches of road at least about 40 m apart, and corners no tighter than about 20 m radius.
+
+## License
+
+Released under the [MIT License](LICENSE).
