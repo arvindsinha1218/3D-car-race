@@ -2,7 +2,7 @@
 
 **[Play now in your browser](https://arvindsinha1218.github.io/3D-car-race/)**
 
-![The game in play: a red car drifts through a bend on the Candy Kingdom track, chasing pink, yellow, teal and orange rivals past giant lollipops, candy canes and cupcakes](screenshot.png)
+![The start screen: rival cars cross the start line under a START / FINISH banner on the Moon Base track, with a crowd in the stands, and below them the cards for all ten tracks, the paint colours and the Race button](screenshot.png)
 
 A 3D arcade racing game that runs in the browser. Race seven computer drivers over ten tracks, from a windmill meadow to a moon base. Drift through corners to fill your nitro, and finish in the top three to open the next track.
 
