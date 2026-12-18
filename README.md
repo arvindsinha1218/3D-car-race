@@ -1,5 +1,9 @@
 # Ten track racer 3D
 
+**[Play now in your browser](https://arvindsinha1218.github.io/3D-car-race/)**
+
+![The game in play: a red car drifts through a bend on the Candy Kingdom track, chasing pink, yellow, teal and orange rivals past giant lollipops, candy canes and cupcakes](screenshot.png)
+
 A 3D arcade racing game that runs in the browser. Race seven computer drivers over ten tracks, and finish in the top three to open the next one.
 
 | Level | Track | What's special |
